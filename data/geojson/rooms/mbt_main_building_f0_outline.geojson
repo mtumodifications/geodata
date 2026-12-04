@@ -1,6 +1,6 @@
 {
   "type": "FeatureCollection",
-  "name": "cork_main_building_floor_0",
+  "name": "mbt_main_building_f0_outline",
   "crs": {"type": "name", "properties": {"name": "urn:ogc:def:crs:OGC:1.3:CRS84"}},
   "features": [
     {"type":"Feature","properties":{"fid":1,"Label":"Workshop A101","Room_Number":"A101","Room_Primary_Function":"workshop","Floor":0,"Block":"A"},"geometry":{"type":"Polygon","coordinates":[[[-8.532788400836681,51.88324841092527],[-8.532783409533012,51.883093227940975],[-8.532684573828952,51.883094053969714],[-8.532687162388639,51.883177385063995],[-8.532713681652442,51.883177483905285],[-8.532714313664137,51.883211746909964],[-8.5327464172027,51.88321195901701],[-8.532746775906649,51.88324856486698],[-8.532788400836681,51.88324841092527]]]}},
