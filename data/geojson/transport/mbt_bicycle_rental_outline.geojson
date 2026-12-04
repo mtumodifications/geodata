@@ -1,0 +1,8 @@
+{
+  "type": "FeatureCollection",
+  "name": "mbt_bicycle_rental_outline",
+  "crs": {"type": "name", "properties": {"name": "urn:ogc:def:crs:OGC:1.3:CRS84"}},
+  "features": [
+    {"type":"Feature","properties":{"fid":1,"Bike_Rental_Name":"TfI Bike Station"},"geometry":{"type":"Polygon","coordinates":[[[-8.532377592959978,51.88655666742576],[-8.53195611796584,51.88658375848518],[-8.531951111988745,51.88653940194601],[-8.531946476204219,51.88649832549704],[-8.532366708139858,51.88647047691016],[-8.532371513464616,51.88650852750469],[-8.532377592959978,51.88655666742576]]]}}
+  ]
+}
