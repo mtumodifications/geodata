@@ -15,20 +15,20 @@ def seed():
     Base.metadata.create_all(engine)
 
     insert_campus_locations(
-        f"{DATA_DIR}/geojson/campus/cork_campus_perimeter.geojson"
+        f"{DATA_DIR}/geojson/boundary/mbt_campus.geojson"
     )
     insert_campus_buildings(
-        f"{DATA_DIR}/geojson/building_outlines/cork_buildings.geojson"
+        f"{DATA_DIR}/geojson/buildings/mbt_buildings_outline.geojson"
     )
     insert_parking_areas(
-        f"{DATA_DIR}/geojson/transport/cork_parking_areas.geojson"
+        f"{DATA_DIR}/geojson/transport/mbt_parking_areas_outline.geojson"
     )
 
     insert_rooms(
-        f"{DATA_DIR}/geojson/room_outlines/cork_main_building_floor_0.geojson"
+        f"{DATA_DIR}/geojson/rooms/mbt_main_building_f0_outline.geojson"
     )
     insert_rooms(
-        f"{DATA_DIR}/geojson/room_outlines/cork_main_building_floor_1.geojson"
+        f"{DATA_DIR}/geojson/rooms/mbt_main_building_f1_outline.geojson"
     )
 
 

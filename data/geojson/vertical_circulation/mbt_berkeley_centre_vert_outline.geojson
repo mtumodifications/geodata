@@ -1,0 +1,6 @@
+{
+  "type": "FeatureCollection",
+  "name": "mbt_berkeley_centre_vert_outline",
+  "crs": {"type": "name", "properties": {"name": "urn:ogc:def:crs:OGC:1.3:CRS84"}},
+  "features": []
+}
